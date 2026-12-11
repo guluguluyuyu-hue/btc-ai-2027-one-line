@@ -14,10 +14,11 @@ import { join } from "node:path";
 // Winner: two checkable claims in one line — a volume threshold
 // (agents settling more BTC between themselves in a day than humans
 // do) and a named first event (a six-figure agent wallet loss by
-// prompt injection, not a hack). "Likely" keeps the hedge honest;
-// the second clause is the memorable, specific interaction.
+// prompt injection, not a hack). Both claims are now hedged ("likely"
+// and "probably"): the original asserted the second event with
+// unhedged certainty, which undercuts the honest-forecast criterion.
 const entry =
-  "By the end of 2027, AI agents will likely settle more Bitcoin between themselves in a day than humans do — and the first six-figure agent wallet loss will come from a prompt injection, not a hack.";
+  "By end of 2027, AI agents will likely settle more Bitcoin among themselves in a day than humans do — and the first six-figure agent wallet loss will probably be a prompt injection, not a hack.";
 
 // Gate self-check: one line, 1-200 characters, not only whitespace.
 if (entry.length < 1 || entry.length > 200) {
